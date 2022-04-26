@@ -1,0 +1,3 @@
+# Project 334 Instituut voor bewegingsstudies
+
+In het studiejaar 2021-2022 is dit project opgezet door [@jayh475](https://github.com/jayh475), [@Milooooo1](https://github.com/Milooooo1), [@Alex-D-G](https://github.com/Alex-D-G), [@gautamkalloe](https://github.com/gautamkalloe) & [@calunak](https://github.com/calunak). Onze opdrachtgever (Jaap Janssen) wilde een goedkope applicatie die op alle besturingssytemen te draaien is waar fysiotherapeuten gebruik kunnen maken van de bestaande Xsens DOT sensoren. Het doel is om op een zo gebruikersvriendelijke manier de bewegingen van cliënten te visualiseren voor de fysiotherapeut.
