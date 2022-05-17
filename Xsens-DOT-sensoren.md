@@ -17,6 +17,17 @@ De Xsens DOT data exporter lijkt qua uiterlijk erg veel op de Xsens DOT server, 
 
 # Known bugs en beperkingen
 
+Windows 11 kan niet verbinden met Bluetooth devices via de Web Bluetooth API. Dit is een bug in chromium, de progress van deze bug wordt [hier](https://bugs.chromium.org/p/chromium/issues/detail?id=1285296) bijgehouden.
+
+Gimbal Lock is een bekend probleem bij gyroscopen. In essentie is gimbal lock het verliezen van een of meerdere assen of “gimbals”, [hier](https://sundaram.wordpress.com/2013/03/08/mathematical-reason-behind-gimbal-lock-in-euler-angles/) is daar in meer detail over te lezen. We zien dit ook terug in ons project wanneer we werken met Euler angles, de Y as gaat dan niet verder dan 90 graden waar we eigenlijk wel verwachten dat hij doorgaat tot 180 graden. Xsens legt [hier ](https://base.xsens.com/s/question/0D509000016hfRyCAI/euler-yaxis-issue-over-90-degrees?language=en_US)uit hoe dat komt. 
+
+Linux heeft een specifieke bluetooth driver nodig (BlueZ) om te kunnen werken met de Web Bluetooth API. [Deze bron](https://acassis.wordpress.com/2016/06/28/how-to-get-chrome-web-bluetooth-working-on-linux/) legt uit hoe je dit werkend krijgt. Echter is dit ons tot dusverre niet gelukt. 
+
+Opera en Brave browsers hebben de Web Bluetooth API globaal uitgezet, op Chrome en Edge werkt deze wel. 
+
+De ID’s van de notificaties syncStatus en exportFlashInfo zijn beide 0x51, echter is het nodig om ze beide in dezelfde enum te hebben staan omdat de notification_handler class hierop gebouwd is. Aangezien syncStatus eerst komt in de enum zal je hier een callback functie aan moeten hangen voor exportFlashInfo.  
+
+Het automatisch synchroniseren van de sensoren is tot nu toe niet mogelijk, er is namelijk toegang nodig tot het Mac-adres van de sensoren. Helaas biedt web bluetooth deze mogelijkheid niet. Belangrijk om te weten is dat de MAC-adressen die te zien zijn wanneer je een device wilt verbinden niet echt zijn, deze zijn kunstmatig gegenereerd om ze uit elkaar te kunnen houden. Er is [een issue aangemaakt](https://github.com/WebBluetoothCG/web-bluetooth/issues/583) op de web bluetooth github, hieruit is geconstateerd dat volgens het World Wide Web Consortium of W3C (de organisatie achter alle standaarden van het web) het niet toegestaan is om een unieke gebruiker te identificeren op basis van web fingerprinting, je kan [hier](https://www.w3.org/TR/fingerprinting-guidance/#what-is-fingerprinting) meer lezen over web fingerprinting.
 
 # Bijlagen
 
