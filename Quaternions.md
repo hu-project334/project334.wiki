@@ -17,6 +17,8 @@ Je hebt twee manieren om de hoek tussen 2 quaternions uit te rekenen, de simpels
 
 Dit is te doen met de onderste formule:
 
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\overrightarrow{v_1}\overrightarrow{v_2}=|\overrightarrow{v_1}||\overrightarrow{v_2}|cos(a)
+
 $$
 \overrightarrow{v_1}  \overrightarrow{v_2} = |\overrightarrow{v_1}||\overrightarrow{v_2}| cos(a)
 $$
