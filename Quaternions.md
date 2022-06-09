@@ -20,7 +20,8 @@ Dit is te doen met de onderste formule:
 <!-- $$
 \overrightarrow{v_1}  \overrightarrow{v_2} = |\overrightarrow{v_1}||\overrightarrow{v_2}| cos(a)
 $$ -->
-<div align="center"><img src="https://latex.codecogs.com/svg.image?\color{White}%5Coverrightarrow%7Bv_1%7D%20%20%5Coverrightarrow%7Bv_2%7D%20%3D%20%7C%5Coverrightarrow%7Bv_1%7D%7C%7C%5Coverrightarrow%7Bv_2%7D%7C%20cos(a)%0D" /></div>
+<div align="center"><img src="https://latex.codecogs.com/svg.image?\color{White}%5Coverrightarrow%7Bv_1%7D%20%20%5Coverrightarrow%7Bv_2%7D%20%3D%20%7C%5Coverrightarrow%7Bv_1%7D%7C%7C%5Coverrightarrow%7Bv_2%7D%7C%20cos(a)%0D#gh-dark-mode-only" /></div>
+<div align="center"><img src="https://latex.codecogs.com/svg.image?\color{Black}%5Coverrightarrow%7Bv_1%7D%20%20%5Coverrightarrow%7Bv_2%7D%20%3D%20%7C%5Coverrightarrow%7Bv_1%7D%7C%7C%5Coverrightarrow%7Bv_2%7D%7C%20cos(a)%0D#gh-light-mode-only" /></div>
 
 Deze formule kan voluit worden geschreven als:
 
