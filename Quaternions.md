@@ -33,13 +33,8 @@ $$ -->
 
 
 De ingewikkeldere manier is een angleQuaternion die de translatie tussen twee andere quaternions representeerd, dus met welke quaternion x kom je van quaternion a naar b. De formule hiervoor is hieronder opgesteld:
-<picture>
-  <source srcset="https://latex.codecogs.com/svg.image?\color{White}angleQuaternion%20%3D%20Q1%20%5Cotimes%20%5Cbar%7BQ2%7D%0D" media="(prefers-color-scheme: dark)">
-</picture>
-<picture>
-  <source srcset="https://latex.codecogs.com/svg.image?\color{Black}angleQuaternion%20%3D%20Q1%20%5Cotimes%20%5Cbar%7BQ2%7D%0D" media="(prefers-color-scheme: light)">
-</picture>
-
+<img src="https://latex.codecogs.com/svg.image?\color{White}angleQuaternion%20%3D%20Q1%20%5Cotimes%20%5Cbar%7BQ2%7D%0D#gh-dark-mode-only"/>
+<img src="https://latex.codecogs.com/svg.image?\color{Black}angleQuaternion%20%3D%20Q1%20%5Cotimes%20%5Cbar%7BQ2%7D%0D#gh-light-mode-only"/>
 <!-- $$
 angleQuaternion = Q1 \otimes \bar{Q2}
 $$ -->
