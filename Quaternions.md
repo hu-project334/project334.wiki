@@ -36,6 +36,9 @@ De ingewikkeldere manier is een angleQuaternion die de translatie tussen twee an
 <picture>
   <source srcset="https://latex.codecogs.com/svg.image?\color{White}angleQuaternion%20%3D%20Q1%20%5Cotimes%20%5Cbar%7BQ2%7D%0D" media="(prefers-color-scheme: dark)">
 </picture>
+<picture>
+  <source srcset="https://latex.codecogs.com/svg.image?\color{Black}angleQuaternion%20%3D%20Q1%20%5Cotimes%20%5Cbar%7BQ2%7D%0D" media="(prefers-color-scheme: light)">
+</picture>
 
 <!-- $$
 angleQuaternion = Q1 \otimes \bar{Q2}
