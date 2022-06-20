@@ -8,7 +8,7 @@ Xsens heeft zelf al een aantal tools ontwikkeld, deze tools zijn echter niet al 
 
 ### Xsens DOT app
 
-De Xsens DOT app is een mobile applicatie die zowel op IOS als op Android te downloaden is. In deze app kan je meerdere sensoren verbinden, synchroniseren en data opnemen in alle verschillende formaten die de sensor biedt. De data wordt opgeslagen in een CSV-bestand met als doel dat de gebruiker dit in een ander programma weer kan gebruiken om het te visualiseren.  
+De Xsens DOT app is een mobile applicatie die zowel op IOS als op Android te downloaden is. In deze app kan je meerdere sensoren verbinden, synchroniseren en data opnemen in alle verschillende formaten die de sensor biedt. De data wordt opgeslagen in een CSV-bestand met als doel dat de gebruiker dit in een ander programma weer kan gebruiken om het te visualiseren.
 
 ### Xsens DOT server
 
@@ -30,7 +30,7 @@ Opera en Brave browsers hebben de Web Bluetooth API globaal uitgezet, op Chrome 
 
 De ID’s van de notificaties syncStatus en exportFlashInfo zijn beide 0x51, echter is het nodig om ze beide in dezelfde enum te hebben staan omdat de notification_handler class hierop gebouwd is. Aangezien syncStatus eerst komt in de enum zal je hier een callback functie aan moeten hangen voor exportFlashInfo.
 
-Het automatisch synchroniseren van de sensoren is tot nu toe niet mogelijk, er is namelijk toegang nodig tot het Mac-adres van de sensoren. Helaas biedt web bluetooth deze mogelijkheid niet. Belangrijk om te weten is dat de MAC-adressen die te zien zijn wanneer je een device wilt verbinden niet echt zijn, deze zijn kunstmatig gegenereerd om ze uit elkaar te kunnen houden. Er is [een issue aangemaakt](https://github.com/WebBluetoothCG/web-bluetooth/issues/583) op de web bluetooth github, hieruit is geconstateerd dat volgens het World Wide Web Consortium of W3C (de organisatie achter alle standaarden van het web) het niet toegestaan is om een unieke gebruiker te identificeren op basis van web fingerprinting, je kan [hier](https://www.w3.org/TR/fingerprinting-guidance/#what-is-fingerprinting) meer lezen over web fingerprinting.
+Het automatisch synchroniseren van de sensoren is tot nu toe niet dynamisch mogelijk, er is namelijk toegang nodig tot het Mac-adres van de sensoren op dit moment is er een gehardcode om zo de synchronisatie toch te kunnen implementeren. Helaas biedt web bluetooth de mogelijkheid niet om het mac adres van het verbonden apparaat op te vragen. Er is [een issue aangemaakt](https://github.com/WebBluetoothCG/web-bluetooth/issues/583) op de web bluetooth github, hieruit is geconstateerd dat volgens het World Wide Web Consortium of W3C (de organisatie achter alle standaarden van het web) het niet toegestaan is om een unieke gebruiker te identificeren op basis van web fingerprinting, je kan [hier](https://www.w3.org/TR/fingerprinting-guidance/#what-is-fingerprinting) meer lezen over web fingerprinting.
 
 ## Onze bluetooth library
 
