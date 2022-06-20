@@ -32,6 +32,7 @@ $$ -->
 <div align="center"><img src="https://latex.codecogs.com/svg.image?\color{Black}angle%20%3D%20acos(%5Cfrac%7Bv_1x%20*%20v_2x%20%2B%20v_1y%20*%20v_2y%20%2B%20v_1z%20*%20v_2z%20%2B%20v_1w%20*%20v_2w%7D%7B%5Csqrt%7Bv_1x%5E2%2Bv_1y%5E2%2Bv_1z%5E2%2Bv_1w%5E2%7D%20*%20%5Csqrt%7Bv_2x%5E2%2Bv_2y%5E2%2Bv_2z%5E2%2Bv_2w%5E2%7D%7D)%0D#gh-light-mode-only" /></div>
 
 
+De ingewikkeldere manier is een angleQuaternion die de translatie tussen twee andere quaternions representeerd, dus met welke quaternion x kom je van quaternion a naar b. De formule hiervoor is hieronder opgesteld:
 <picture>
   <source srcset="https://render.githubusercontent.com/render/math?math=angleQuaternion%20%3D%20Q1%20%5Cotimes%20%5Cbar%7BQ2%7D%0D" media="(prefers-color-scheme: dark)">
 </picture>
@@ -40,4 +41,4 @@ $$ -->
 angleQuaternion = Q1 \otimes \bar{Q2}
 $$ -->
 
-<div align="center"><img style="background: white;" src=""></div>
+<div align="center"><img style="background: white;" src="https://render.githubusercontent.com/render/math?math=angleQuaternion%20%3D%20Q1%20%5Cotimes%20%5Cbar%7BQ2%7D%0D"></div>
