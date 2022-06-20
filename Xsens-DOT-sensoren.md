@@ -28,9 +28,38 @@ Linux heeft een specifieke bluetooth driver nodig (BlueZ) om te kunnen werken me
 
 Opera en Brave browsers hebben de Web Bluetooth API globaal uitgezet, op Chrome en Edge werkt deze wel.
 
-De ID’s van de notificaties syncStatus en exportFlashInfo zijn beide 0x51, echter is het nodig om ze beide in dezelfde enum te hebben staan omdat de notification_handler class hierop gebouwd is. Aangezien syncStatus eerst komt in de enum zal je hier een callback functie aan moeten hangen voor exportFlashInfo.  
+De ID’s van de notificaties syncStatus en exportFlashInfo zijn beide 0x51, echter is het nodig om ze beide in dezelfde enum te hebben staan omdat de notification_handler class hierop gebouwd is. Aangezien syncStatus eerst komt in de enum zal je hier een callback functie aan moeten hangen voor exportFlashInfo.
 
 Het automatisch synchroniseren van de sensoren is tot nu toe niet mogelijk, er is namelijk toegang nodig tot het Mac-adres van de sensoren. Helaas biedt web bluetooth deze mogelijkheid niet. Belangrijk om te weten is dat de MAC-adressen die te zien zijn wanneer je een device wilt verbinden niet echt zijn, deze zijn kunstmatig gegenereerd om ze uit elkaar te kunnen houden. Er is [een issue aangemaakt](https://github.com/WebBluetoothCG/web-bluetooth/issues/583) op de web bluetooth github, hieruit is geconstateerd dat volgens het World Wide Web Consortium of W3C (de organisatie achter alle standaarden van het web) het niet toegestaan is om een unieke gebruiker te identificeren op basis van web fingerprinting, je kan [hier](https://www.w3.org/TR/fingerprinting-guidance/#what-is-fingerprinting) meer lezen over web fingerprinting.
+
+## Onze bluetooth library
+
+### Structuur
+
+We hebben 4 centrale bestanden waarin de belangrijkste functionaliteiten en informatie te vinden is. Deze 4 bestanden zijn:
+
+**[bluetooth.js](https://github.com/hu-project334/project334/blob/main/src/libraries/bluetooth.js)**
+
+In dit bestand is de centrale XsensDot class te vinden. Deze class bevat alle functionaliteiten van de sensor en alle communicatie met WebBluetooth.
+
+**[bluetooth_enums.js](https://github.com/hu-project334/project334/blob/main/src/libraries/bluetooth_enums.js)**
+
+In dit bestand zijn alle hexadecimale waardes gedefinieerd in enums zodat de code makkelijk te lezen is.
+
+**[notification_handler](https://github.com/hu-project334/project334/blob/main/src/libraries/notification_handler.js)**
+
+De notification_handler class zorgt ervoor dat je verschillende call back functies kan hangen aan verschillende enum types. Tot op heden is dit wel gelimiteerd tot enum types uit notificationEnum
+
+**[payload_handlers](https://github.com/hu-project334/project334/blob/main/src/libraries/payload_handlers.js)**
+
+In het payload_handlers.js bestand is alle wiskunde en parsing van de sensor data te vinden. Tot op heden is er maar een handler voor de orientationQuaternion payload.
+
+### TODOs
+
+- De mogelijkheid dat je de macadres van de sensor mee kan geven aan het object
+
+
+
 
 ## Bijlagen
 
